@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" id="top">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ILB SkyTrack</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="page">
+    <nav class="topnav">
+      <div class="topnav__left">
+        <a class="brand" href="http://127.0.0.1:3000/index.html" aria-label="ILB SkyTrack Home">✈️ ILB SkyTrack</a>
+      </div>
+      <div class="topnav__right">
+        <button id="homeBtn" class="btn btn--ghost" type="button">Home</button>
+      </div>
+    </nav>
+    <header class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">Track flight prices with ease</h1>
+        <p class="hero__subtitle">Search, watch drops, and catch deals.</p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card search-card">
+        <form id="searchForm" class="form">
+          <div class="form__grid">
+            <div class="field">
+              <div class="input-with-icon">
+                <span class="input-icon" aria-hidden="true">📍</span>
+                <input type="text" id="from" placeholder="From (e.g. Mumbai)" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="input-with-icon">
+                <span class="input-icon" aria-hidden="true">🎯</span>
+                <input type="text" id="to" placeholder="To (e.g. Dubai)" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="input-with-icon">
+                <span class="input-icon" aria-hidden="true">📅</span>
+                <input type="date" id="date" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="input-with-icon">
+                <span class="input-icon" aria-hidden="true">💰</span>
+                <input type="number" id="budget" placeholder="Max Price" required />
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn--primary">
+            <span>Search Flights</span>
+          </button>
+        </form>
+        <p id="status" class="status"></p>
+      </section>
+
+      <section class="results">
+        <div id="results" class="results__grid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Made with 💙 by ILB SkyTrack</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+
+    document.getElementById('homeBtn').addEventListener('click', () => {
+      window.location.href = "http://127.0.0.1:3000/index.html"; 
+    });
+  </script>
+</body>
+</html>
+
+
+
+
+
